@@ -1,0 +1,16 @@
+@media(max-width:768px){
+
+.sidebar{
+    width:100%;
+    min-height:auto;
+}
+
+.container-fluid{
+    padding:15px;
+}
+
+.table{
+    font-size:14px;
+}
+
+}
